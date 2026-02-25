@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" width="300" height="80">
+  <!-- Hexagon icon -->
+  <polygon points="40,12 58,12 68,28 58,44 40,44 30,28" fill="#1A2B5E"/>
+  <!-- Lightning bolt inside hexagon -->
+  <polygon points="47,19 43,30 49,30 42,41 51,27 45,27" fill="#F97316"/>
+  <!-- Brand name -->
+  <text x="80" y="33" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="#1A2B5E" letter-spacing="-1">Tec</text>
+  <text x="117" y="33" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="#F97316" letter-spacing="-1">Vibe</text>
+  <!-- Tagline -->
+  <text x="80" y="52" font-family="Arial, sans-serif" font-size="10" font-weight="400" fill="#6B7280" letter-spacing="3">SOLUTIONS</text>
+</svg>

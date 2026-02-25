@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 80" width="280" height="80">
+  <!-- Leaf icon -->
+  <g transform="translate(10, 10)">
+    <!-- Stem -->
+    <path d="M30 58 Q30 35 42 18" stroke="#2D6A4F" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <!-- Leaf shape -->
+    <path d="M42 18 C55 8, 68 12, 65 28 C62 42, 48 48, 30 58 C30 58, 38 36, 42 18Z" fill="#40916C"/>
+    <!-- Leaf vein -->
+    <path d="M42 18 C40 32, 35 46, 30 58" stroke="#1B4332" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="88" y="38" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#1B4332" letter-spacing="-0.5">Pure</text>
+  <text x="88" y="62" font-family="Georgia, serif" font-size="22" font-weight="400" fill="#40916C" letter-spacing="2">ROOTS</text>
+  <!-- Tagline dot accent -->
+  <circle cx="78" cy="55" r="3" fill="#40916C"/>
+</svg>

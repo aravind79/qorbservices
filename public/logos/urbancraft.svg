@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 80" width="310" height="80">
+  <!-- Diamond icon -->
+  <g transform="translate(10, 10)">
+    <polygon points="30,4 50,4 60,20 30,58 0,20" fill="#1C1917" opacity="0.9"/>
+    <polygon points="30,4 50,4 60,20 30,18" fill="#D4A843" opacity="0.9"/>
+    <polygon points="0,20 60,20 30,58" fill="#1C1917"/>
+    <line x1="0" y1="20" x2="60" y2="20" stroke="#D4A843" stroke-width="1.5"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="82" y="36" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="700" fill="#1C1917" letter-spacing="1">URBAN</text>
+  <text x="82" y="58" font-family="Georgia, Times New Roman, serif" font-size="20" font-weight="400" fill="#D4A843" letter-spacing="4">CRAFT</text>
+</svg>
